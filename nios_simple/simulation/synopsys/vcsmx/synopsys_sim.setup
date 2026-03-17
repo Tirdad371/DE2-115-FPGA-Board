@@ -1,0 +1,19 @@
+
+WORK > DEFAULT
+DEFAULT:                 ./libraries/work/                   
+work:                    ./libraries/work/                   
+jtag_uart:               ./libraries/jtag_uart/              
+fifo_to_pixel_converter: ./libraries/fifo_to_pixel_converter/
+video_sync_generator:    ./libraries/video_sync_generator/   
+pixel_converter:         ./libraries/pixel_converter/        
+timing_adapter:          ./libraries/timing_adapter/         
+fifo:                    ./libraries/fifo/                   
+sgdma_pixel:             ./libraries/sgdma_pixel/            
+sdram:                   ./libraries/sdram/                  
+pll:                     ./libraries/pll/                    
+altera_ver:              ./libraries/altera_ver/             
+lpm_ver:                 ./libraries/lpm_ver/                
+sgate_ver:               ./libraries/sgate_ver/              
+altera_mf_ver:           ./libraries/altera_mf_ver/          
+altera_lnsim_ver:        ./libraries/altera_lnsim_ver/       
+cycloneive_ver:          ./libraries/cycloneive_ver/         

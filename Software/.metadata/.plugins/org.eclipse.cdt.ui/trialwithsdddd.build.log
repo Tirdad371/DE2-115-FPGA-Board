@@ -1,0 +1,296 @@
+
+**** Build of configuration Nios II for project trialwithsdddd ****
+
+make all 
+      1 [main] sh 7428 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+      1 [main] sh 11844 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+      1 [main] echo 10196 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Building ../trialwithsdddd_bsp
+make --no-print-directory -C ../trialwithsdddd_bsp
+      1 [main] pwd 10060 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+      1 [main] sh 5884 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+      1 [main] sh 9812 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+[BSP build complete]
+      1 [main] echo 17464 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling alt_touchscreen.c to obj/default/alt_touchscreen.o
+      1 [main] mkdir 3324 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/alt_touchscreen.o alt_touchscreen.c
+alt_touchscreen.c: In function 'hardware_stop':
+alt_touchscreen.c:515: warning: implicit declaration of function 'alt_irq_register'
+alt_touchscreen.c: In function 'alt_touchscreen_get_pen':
+alt_touchscreen.c:969: warning: pointer targets in passing argument 5 of 'get_coherent_pen_data' differ in signedness
+alt_touchscreen.c:969: warning: pointer targets in passing argument 6 of 'get_coherent_pen_data' differ in signedness
+      1 [main] echo 14204 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling alt_tpo_lcd/alt_tpo_lcd.c to obj/default/alt_tpo_lcd/alt_tpo_lcd.o
+      1 [main] mkdir 5984 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/alt_tpo_lcd/alt_tpo_lcd.o alt_tpo_lcd/alt_tpo_lcd.c
+      1 [main] echo 7620 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling alt_video_display.c to obj/default/alt_video_display.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 3628 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/alt_video_display.o alt_video_display.c
+      1 [main] echo 5980 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling fonts/tahomabold_20.c to obj/default/fonts/tahomabold_20.o
+      1 [main] mkdir 17668 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/fonts/tahomabold_20.o fonts/tahomabold_20.c
+      1 [main] echo 15556 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling fonts/tahomabold_32.c to obj/default/fonts/tahomabold_32.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 4464 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/fonts/tahomabold_32.o fonts/tahomabold_32.c
+      1 [main] echo 4352 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling graphics_lib/simple_graphics.c to obj/default/graphics_lib/simple_graphics.o
+      1 [main] mkdir 17480 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/graphics_lib/simple_graphics.o graphics_lib/simple_graphics.c
+      1 [main] echo 5044 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling graphics_lib/simple_text.c to obj/default/graphics_lib/simple_text.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 3760 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/graphics_lib/simple_text.o graphics_lib/simple_text.c
+graphics_lib/simple_text.c: In function 'vid_print_char_alpha':
+graphics_lib/simple_text.c:287: warning: pointer targets in passing argument 2 of 'seperate_color_channels' differ in signedness
+graphics_lib/simple_text.c:299: warning: pointer targets in passing argument 5 of 'merge_color_channels' differ in signedness
+      1 [main] echo 9552 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling hello_world.c to obj/default/hello_world.o
+      1 [main] mkdir 10568 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/hello_world.o hello_world.c
+hello_world.c:52: warning: missing braces around initializer
+hello_world.c:52: warning: (near initialization for 'name_list[0]')
+hello_world.c: In function 'main':
+hello_world.c:471: warning: unused variable 'text'
+      1 [main] echo 7184 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/cdjpeg.c to obj/default/jpeg/cdjpeg.o
+      1 [main] mkdir 17828 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/cdjpeg.o jpeg/cdjpeg.c
+      1 [main] echo 17144 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jcomapi.c to obj/default/jpeg/jcomapi.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 17940 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jcomapi.o jpeg/jcomapi.c
+      1 [main] echo 3676 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdapimin.c to obj/default/jpeg/jdapimin.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 17640 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdapimin.o jpeg/jdapimin.c
+      1 [main] echo 7308 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdapistd.c to obj/default/jpeg/jdapistd.o
+      1 [main] mkdir 10804 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdapistd.o jpeg/jdapistd.c
+      1 [main] echo 15896 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdatasrc.c to obj/default/jpeg/jdatasrc.o
+      1 [main] mkdir 18360 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdatasrc.o jpeg/jdatasrc.c
+      1 [main] echo 12828 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdcoefct.c to obj/default/jpeg/jdcoefct.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 10572 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdcoefct.o jpeg/jdcoefct.c
+      1 [main] echo 8524 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdcolor.c to obj/default/jpeg/jdcolor.o
+      1 [main] mkdir 4636 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdcolor.o jpeg/jdcolor.c
+      1 [main] echo 9372 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jddctmgr.c to obj/default/jpeg/jddctmgr.o
+      1 [main] mkdir 3040 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jddctmgr.o jpeg/jddctmgr.c
+      1 [main] echo 1856 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdhuff.c to obj/default/jpeg/jdhuff.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 7164 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdhuff.o jpeg/jdhuff.c
+      1 [main] echo 3824 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdinput.c to obj/default/jpeg/jdinput.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 5868 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdinput.o jpeg/jdinput.c
+      1 [main] echo 13488 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdmainct.c to obj/default/jpeg/jdmainct.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 6344 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdmainct.o jpeg/jdmainct.c
+      1 [main] echo 9968 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdmarker.c to obj/default/jpeg/jdmarker.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 3584 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdmarker.o jpeg/jdmarker.c
+      1 [main] echo 7988 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdmaster.c to obj/default/jpeg/jdmaster.o
+      1 [main] mkdir 12948 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdmaster.o jpeg/jdmaster.c
+      1 [main] echo 17096 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdmerge.c to obj/default/jpeg/jdmerge.o
+      1 [main] mkdir 4560 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdmerge.o jpeg/jdmerge.c
+      1 [main] echo 12324 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdphuff.c to obj/default/jpeg/jdphuff.o
+      1 [main] mkdir 11548 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdphuff.o jpeg/jdphuff.c
+      1 [main] echo 18072 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jdpostct.c to obj/default/jpeg/jdpostct.o
+      1 [main] mkdir 11048 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdpostct.o jpeg/jdpostct.c
+      1 [main] echo 13472 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jdsample.c to obj/default/jpeg/jdsample.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 16772 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jdsample.o jpeg/jdsample.c
+      1 [main] echo 5360 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jerror.c to obj/default/jpeg/jerror.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 8160 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jerror.o jpeg/jerror.c
+      1 [main] echo 14596 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jfdctflt.c to obj/default/jpeg/jfdctflt.o
+      1 [main] mkdir 8076 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jfdctflt.o jpeg/jfdctflt.c
+      1 [main] echo 15220 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jfdctfst.c to obj/default/jpeg/jfdctfst.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 11628 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jfdctfst.o jpeg/jfdctfst.c
+      1 [main] echo 17424 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jfdctint.c to obj/default/jpeg/jfdctint.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 6760 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jfdctint.o jpeg/jfdctint.c
+      1 [main] echo 4468 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jidctflt.c to obj/default/jpeg/jidctflt.o
+      1 [main] mkdir 2336 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jidctflt.o jpeg/jidctflt.c
+      1 [main] echo 11596 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jidctfst.c to obj/default/jpeg/jidctfst.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 12392 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jidctfst.o jpeg/jidctfst.c
+      1 [main] echo 2860 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jidctint.c to obj/default/jpeg/jidctint.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 3884 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jidctint.o jpeg/jidctint.c
+      1 [main] echo 11372 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jidctred.c to obj/default/jpeg/jidctred.o
+      1 [main] mkdir 18180 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jidctred.o jpeg/jidctred.c
+      1 [main] echo 4028 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jmemmgr.c to obj/default/jpeg/jmemmgr.o
+      1 [main] mkdir 8292 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jmemmgr.o jpeg/jmemmgr.c
+      1 [main] echo 4196 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jmemnobs.c to obj/default/jpeg/jmemnobs.o
+      1 [main] mkdir 13420 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jmemnobs.o jpeg/jmemnobs.c
+      1 [main] echo 18116 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Compiling jpeg/jquant1.c to obj/default/jpeg/jquant1.o
+the public mailing list cygwin@cygwin.com
+      1 [main] mkdir 3068 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jquant1.o jpeg/jquant1.c
+      1 [main] echo 15784 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jquant2.c to obj/default/jpeg/jquant2.o
+      1 [main] mkdir 14308 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jquant2.o jpeg/jquant2.c
+      1 [main] echo 18320 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/jutils.c to obj/default/jpeg/jutils.o
+      1 [main] mkdir 7952 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/jutils.o jpeg/jutils.c
+      1 [main] echo 17796 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling jpeg/rdcolmap.c to obj/default/jpeg/rdcolmap.o
+      1 [main] mkdir 16616 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/jpeg/rdcolmap.o jpeg/rdcolmap.c
+      1 [main] echo 9236 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+Info: Compiling touch_spi.c to obj/default/touch_spi.o
+      1 [main] mkdir 1332 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+nios2-elf-gcc -xc -MP -MMD -c -I../trialwithsdddd_bsp/HAL/inc -I../trialwithsdddd_bsp -I../trialwithsdddd_bsp/drivers/inc  -DSYSTEM_BUS_WIDTH=32 -pipe -D__hal__ -DALT_PROVIDE_GMON -DALT_NO_INSTRUCTION_EMULATION -DALT_SINGLE_THREADED    -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o obj/default/touch_spi.o touch_spi.c
+touch_spi.c: In function 'Touch_Init':
+touch_spi.c:70: warning: implicit declaration of function 'memset'
+touch_spi.c:70: warning: incompatible implicit declaration of built-in function 'memset'
+touch_spi.c:86: warning: implicit declaration of function 'alt_irq_register'
+      1 [main] true 12860 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+the public mailing list cygwin@cygwin.com
+      1 [main] echo 17912 find_fast_cwd: WARNING: Couldn't compute FAST_CWD pointer.  Please report this problem to
+Info: Linking trialwithsdddd.elf
+the public mailing list cygwin@cygwin.com
+nios2-elf-g++  -T'../trialwithsdddd_bsp/linker.x' -msys-crt0='../trialwithsdddd_bsp/obj/HAL/src/crt0.o' -msys-lib=hal_bsp -L../trialwithsdddd_bsp   -Wl,-Map=trialwithsdddd.map   -O0 -g -Wall   -EL -mno-hw-div -mhw-mul -mno-hw-mulx -pg  -o trialwithsdddd.elf obj/default/alt_touchscreen.o obj/default/alt_tpo_lcd/alt_tpo_lcd.o obj/default/alt_video_display.o obj/default/fonts/tahomabold_20.o obj/default/fonts/tahomabold_32.o obj/default/graphics_lib/simple_graphics.o obj/default/graphics_lib/simple_text.o obj/default/hello_world.o obj/default/jpeg/cdjpeg.o obj/default/jpeg/jcomapi.o obj/default/jpeg/jdapimin.o obj/default/jpeg/jdapistd.o obj/default/jpeg/jdatasrc.o obj/default/jpeg/jdcoefct.o obj/default/jpeg/jdcolor.o obj/default/jpeg/jddctmgr.o obj/default/jpeg/jdhuff.o obj/default/jpeg/jdinput.o obj/default/jpeg/jdmainct.o obj/default/jpeg/jdmarker.o obj/default/jpeg/jdmaster.o obj/default/jpeg/jdmerge.o obj/default/jpeg/jdphuff.o obj/default/jpeg/jdpostct.o obj/default/jpeg/jdsample.o obj/default/jpeg/jerror.o obj/default/jpeg/jfdctflt.o obj/default/jpeg/jfdctfst.o obj/default/jpeg/jfdctint.o obj/default/jpeg/jidctflt.o obj/default/jpeg/jidctfst.o obj/default/jpeg/jidctint.o obj/default/jpeg/jidctred.o obj/default/jpeg/jmemmgr.o obj/default/jpeg/jmemnobs.o obj/default/jpeg/jquant1.o obj/default/jpeg/jquant2.o obj/default/jpeg/jutils.o obj/default/jpeg/rdcolmap.o obj/default/touch_spi.o -lm 
+../trialwithsdddd_bsp\libhal_bsp.a(sd_controller.o): In function `sd_controller_init':
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:171: undefined reference to `alt_ticks_per_second'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:172: undefined reference to `alt_ticks_per_second'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:173: undefined reference to `alt_ticks_per_second'
+../trialwithsdddd_bsp\libhal_bsp.a(sd_controller.o): In function `sd_sendreceive_spi':
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:676: undefined reference to `alt_nticks'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:686: undefined reference to `alt_nticks'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:702: undefined reference to `alt_nticks'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:741: undefined reference to `alt_nticks'
+C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:759: undefined reference to `alt_nticks'
+../trialwithsdddd_bsp\libhal_bsp.a(sd_controller.o):C:\Users\Tirdad\Downloads\DE2_115_LTM_Pic\DE2_115_LTM_Pic\DE2_115_LTM_Pic\Software\trialwithsdddd_bsp/drivers/src/sd_controller.c:811: more undefined references to `alt_nticks' follow
+collect2: ld returned 1 exit status
+make: *** [trialwithsdddd.elf] Error 1
+
+**** Build Finished ****

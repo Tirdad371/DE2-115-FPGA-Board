@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_jtag_uart.v"
+   type="VERILOG"
+   library="jtag_uart" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_fifo_to_pixel_converter.v"
+   type="VERILOG"
+   library="fifo_to_pixel_converter" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_fifo_to_pixel_converter_fifo.v"
+   type="VERILOG"
+   library="fifo_to_pixel_converter" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_video_sync_generator.vo"
+   type="VERILOG"
+   library="video_sync_generator" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_pixel_converter.vo"
+   type="VERILOG"
+   library="pixel_converter" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_timing_adapter.v"
+   type="VERILOG"
+   library="timing_adapter" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_fifo.v"
+   type="VERILOG"
+   library="fifo" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_sgdma_pixel.v"
+   type="VERILOG"
+   library="sgdma_pixel" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_sdram.v"
+   type="VERILOG"
+   library="sdram" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_sdram_test_component.v"
+   type="VERILOG"
+   library="sdram" />
+ <file
+   path="nios_simple/simulation/submodules/nios_simple_pll.vo"
+   type="VERILOG"
+   library="pll" />
+ <file path="nios_simple/simulation/nios_simple.v" type="VERILOG" />
+ <topLevel name="nios_simple" />
+ <deviceFamily name="cycloneive" />
+ <modelMap
+   controllerPath="nios_simple.descriptor_mem"
+   modelPath="nios_simple.descriptor_mem" />
+</simPackage>

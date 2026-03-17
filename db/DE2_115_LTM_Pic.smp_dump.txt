@@ -1,0 +1,119 @@
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sgdma_pixel:the_sgdma_pixel|sgdma_pixel_desc_address_fifo:the_sgdma_pixel_desc_address_fifo|scfifo:sgdma_pixel_desc_address_fifo_desc_address_fifo|a_fffifo:subfifo|a_fefifo:fifo_state|sm_emptyfull
+Name state_middle state_full state_empty 
+state_empty 0 0 0 
+state_middle 1 0 1 
+state_full 0 1 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sgdma_pixel:the_sgdma_pixel|sgdma_pixel_chain:the_sgdma_pixel_chain|descriptor_read_which_resides_within_sgdma_pixel:the_descriptor_read_which_resides_within_sgdma_pixel|descriptor_read_which_resides_within_sgdma_pixel_control_bits_fifo:the_descriptor_read_which_resides_within_sgdma_pixel_control_bits_fifo|scfifo:descriptor_read_which_resides_within_sgdma_pixel_control_bits_fifo_controlbitsfifo|a_fffifo:subfifo|a_fefifo:fifo_state|sm_emptyfull
+Name state_middle state_full state_empty 
+state_empty 0 0 0 
+state_middle 1 0 1 
+state_full 0 1 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sdram:the_sdram|m_next
+Name m_next.010000000 m_next.000010000 m_next.000001000 m_next.000000001 
+m_next.000000001 0 0 0 0 
+m_next.000001000 0 0 1 1 
+m_next.000010000 0 1 0 1 
+m_next.010000000 1 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sdram:the_sdram|m_state
+Name m_state.100000000 m_state.010000000 m_state.001000000 m_state.000100000 m_state.000010000 m_state.000001000 m_state.000000100 m_state.000000010 m_state.000000001 
+m_state.000000001 0 0 0 0 0 0 0 0 0 
+m_state.000000010 0 0 0 0 0 0 0 1 1 
+m_state.000000100 0 0 0 0 0 0 1 0 1 
+m_state.000001000 0 0 0 0 0 1 0 0 1 
+m_state.000010000 0 0 0 0 1 0 0 0 1 
+m_state.000100000 0 0 0 1 0 0 0 0 1 
+m_state.001000000 0 0 1 0 0 0 0 0 1 
+m_state.010000000 0 1 0 0 0 0 0 0 1 
+m_state.100000000 1 0 0 0 0 0 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sdram:the_sdram|i_next
+Name i_next.111 i_next.101 i_next.010 i_next.000 
+i_next.000 0 0 0 0 
+i_next.010 0 0 1 1 
+i_next.101 0 1 0 1 
+i_next.111 1 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sdram:the_sdram|i_state
+Name i_state.111 i_state.101 i_state.011 i_state.010 i_state.001 i_state.000 
+i_state.000 0 0 0 0 0 0 
+i_state.001 0 0 0 0 1 1 
+i_state.010 0 0 0 1 0 1 
+i_state.011 0 0 1 0 0 1 
+i_state.101 0 1 0 0 0 1 
+i_state.111 1 0 0 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sd_card_controller:the_sd_card_controller|sd_controller:sd_card_controller|state_on_last_spi_clk
+Name state_on_last_spi_clk.WAIT state_on_last_spi_clk.ERROR_STATE state_on_last_spi_clk.DATA_BUSY state_on_last_spi_clk.SHIFT_IN_DATA_RSP state_on_last_spi_clk.SHIFT_OUT_CRC16 state_on_last_spi_clk.SHIFT_OUT_DATA state_on_last_spi_clk.SHIFT_OUT_DATA_TOKEN state_on_last_spi_clk.SHIFT_IN_CRC16 state_on_last_spi_clk.SHIFT_IN_DATA state_on_last_spi_clk.WAIT_FOR_DATA_START state_on_last_spi_clk.SHIFT_IN_CMD_RSP state_on_last_spi_clk.WAIT_FOR_RSP_START state_on_last_spi_clk.SHIFT_OUT_CMD state_on_last_spi_clk.IDLE 
+state_on_last_spi_clk.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state_on_last_spi_clk.SHIFT_OUT_CMD 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state_on_last_spi_clk.WAIT_FOR_RSP_START 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state_on_last_spi_clk.SHIFT_IN_CMD_RSP 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state_on_last_spi_clk.WAIT_FOR_DATA_START 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state_on_last_spi_clk.SHIFT_IN_DATA 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state_on_last_spi_clk.SHIFT_IN_CRC16 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state_on_last_spi_clk.SHIFT_OUT_DATA_TOKEN 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state_on_last_spi_clk.SHIFT_OUT_DATA 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state_on_last_spi_clk.SHIFT_OUT_CRC16 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state_on_last_spi_clk.SHIFT_IN_DATA_RSP 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state_on_last_spi_clk.DATA_BUSY 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state_on_last_spi_clk.ERROR_STATE 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state_on_last_spi_clk.WAIT 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sd_card_controller:the_sd_card_controller|sd_controller:sd_card_controller|last_state
+Name last_state.WAIT last_state.ERROR_STATE last_state.DATA_BUSY last_state.SHIFT_IN_DATA_RSP last_state.SHIFT_OUT_CRC16 last_state.SHIFT_OUT_DATA last_state.SHIFT_OUT_DATA_TOKEN last_state.SHIFT_IN_CRC16 last_state.SHIFT_IN_DATA last_state.WAIT_FOR_DATA_START last_state.SHIFT_IN_CMD_RSP last_state.WAIT_FOR_RSP_START last_state.SHIFT_OUT_CMD last_state.IDLE 
+last_state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+last_state.SHIFT_OUT_CMD 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+last_state.WAIT_FOR_RSP_START 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+last_state.SHIFT_IN_CMD_RSP 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+last_state.WAIT_FOR_DATA_START 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+last_state.SHIFT_IN_DATA 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+last_state.SHIFT_IN_CRC16 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+last_state.SHIFT_OUT_DATA_TOKEN 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+last_state.SHIFT_OUT_DATA 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+last_state.SHIFT_OUT_CRC16 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+last_state.SHIFT_IN_DATA_RSP 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+last_state.DATA_BUSY 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+last_state.ERROR_STATE 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+last_state.WAIT 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|sd_card_controller:the_sd_card_controller|sd_controller:sd_card_controller|current_state
+Name current_state.WAIT current_state.ERROR_STATE current_state.DATA_BUSY current_state.SHIFT_IN_DATA_RSP current_state.SHIFT_OUT_CRC16 current_state.SHIFT_OUT_DATA current_state.SHIFT_OUT_DATA_TOKEN current_state.SHIFT_IN_CRC16 current_state.SHIFT_IN_DATA current_state.WAIT_FOR_DATA_START current_state.SHIFT_IN_CMD_RSP current_state.WAIT_FOR_RSP_START current_state.SHIFT_OUT_CMD current_state.IDLE 
+current_state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+current_state.SHIFT_OUT_CMD 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+current_state.WAIT_FOR_RSP_START 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+current_state.SHIFT_IN_CMD_RSP 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+current_state.WAIT_FOR_DATA_START 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+current_state.SHIFT_IN_DATA 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+current_state.SHIFT_IN_CRC16 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+current_state.SHIFT_OUT_DATA_TOKEN 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+current_state.SHIFT_OUT_DATA 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+current_state.SHIFT_OUT_CRC16 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+current_state.SHIFT_IN_DATA_RSP 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+current_state.DATA_BUSY 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+current_state.ERROR_STATE 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+current_state.WAIT 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|nios_simple_clock_0:the_nios_simple_clock_0|nios_simple_clock_0_master_FSM:master_FSM|master_state
+Name master_state.100 master_state.010 master_state.001 
+master_state.001 0 0 0 
+master_state.010 0 1 1 
+master_state.100 1 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|nios_simple_clock_0:the_nios_simple_clock_0|nios_simple_clock_0_slave_FSM:slave_FSM|slave_state
+Name slave_state.100 slave_state.010 slave_state.001 
+slave_state.001 0 0 0 
+slave_state.010 0 1 1 
+slave_state.100 1 0 1 
+
+State Machine - |DE2_115_LTM_Pic|nios_simple:nios_simple_ins|cpu:the_cpu|cpu_nios2_oci:the_cpu_nios2_oci|cpu_jtag_debug_module_wrapper:the_cpu_jtag_debug_module_wrapper|cpu_jtag_debug_module_tck:the_cpu_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
